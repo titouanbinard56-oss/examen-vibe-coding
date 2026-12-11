@@ -1,8 +1,8 @@
 # Design de la page de La Rustine
 
 ## Pour Inès
-- En premier : ouvert ce soir ?, prix, pas besoin de savoir réparer
-- Ensuite : adresse, venir sans rendez-vous, lien infos-pratiques.html
+- Ce qu'elle doit trouver en premier : ouvert ce soir ? (mar. et jeu. 17 h - 20 h, sam.) / prix étudiant : 1re visite gratuite, puis 8 € l'an / pas besoin de savoir réparer, un bénévole aide pour son vélo qui déraille
+- Ce qu'elle doit pouvoir faire ensuite : venir après les cours sans rendez-vous avec son vélo / trouver l'adresse (12 rue du Moyeu, Nantes) / ouvrir Infos pratiques
 
 ## Couleurs
 - Texte : #1A1A1A
