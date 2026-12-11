@@ -2,49 +2,62 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <title>Bienvenue</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Rustine · Atelier vélo participatif et solidaire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <table class="page" width="980" align="center">
-    <tr>
-      <td colspan="2" class="bandeau">
-        <div class="gros-titre">BIENVENUE SUR LE SITE INTERNET DE L'ASSOCIATION LA RUSTINE !!!</div>
-        <div class="sous-titre">atelier vélo participatif et solidaire - association loi 1901 - depuis 2014</div>
-      </td>
-    </tr>
-    <tr>
-      <td class="colonne-gauche" width="200">
-        <div class="menu-titre">MENU</div>
-        <div><a href="#histoire">Notre histoire</a></div>
-        <div><a href="#occasion">Vélos</a></div>
-        <div><a href="#selle">Remise en selle</a></div>
-        <div><a href="#benevoles">Bénévoles</a></div>
-        <div><a href="#infos">Infos</a></div>
-        <br>
-        <div class="petit">Site réalisé par un bénévole en 2015. Dernière mise à jour : 2017.</div>
-      </td>
-      <td class="colonne-droite">
-        <div class="titre" id="histoire">Notre histoire</div>
-        <p>La Rustine est un atelier vélo participatif et solidaire, créé en 2014 par une bande d'amis cyclistes. C'est une association loi 1901, animée par une trentaine de bénévoles et deux salariés. À La Rustine, on ne répare pas votre vélo à votre place : on vous aide à le réparer vous-même. Vous trouvez sur place des outils, des pièces et des bénévoles qui vous montrent comment faire. Notre objectif : que chacun puisse rouler à vélo, quel que soit son budget, et apprenne à entretenir sa monture.</p>
+  <header class="site-header">
+    <a class="brand" href="index.html">La Rustine</a>
+  </header>
 
-        <div class="titre" id="benevoles">Devenir bénévole</div>
-        <p>Pas besoin d'être expert en mécanique : nous vous formons. Il suffit d'aimer le vélo et le contact. Les bénévoles accueillent les adhérents, montrent les gestes, trient les pièces et préparent les vélos d'occasion. Une réunion d'accueil des nouveaux bénévoles a lieu le premier jeudi du mois, à 19 h, à l'atelier. Pour en savoir plus <a href="#infos">cliquez ici</a>.</p>
+  <main class="page-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <h1 id="page-title">La Rustine</h1>
+      <p class="tagline">Atelier vélo participatif et solidaire</p>
+      <p>Vous n'avez pas besoin de savoir réparer : on vous aide à réparer votre vélo vous-même.</p>
+    </section>
 
-        <div class="titre" id="occasion">Vélos d'occasion</div>
-        <p>Nous vendons des vélos reconditionnés par nos bénévoles, de 60 € à 150 €. La vente a lieu le samedi, aux horaires de l'atelier. Chaque vélo est vérifié avant la vente.</p>
+    <div class="quick-info">
+      <section class="info-card hours-card" aria-labelledby="hours-title">
+        <h2 id="hours-title">Horaires de l'atelier</h2>
+        <ul class="schedule-list">
+          <li><span>Mardi</span><strong>17 h – 20 h</strong></li>
+          <li><span>Jeudi</span><strong>17 h – 20 h</strong></li>
+          <li><span>Samedi</span><strong>10 h – 13 h et 14 h – 18 h</strong></li>
+          <li><span>Lundi, mercredi, vendredi et dimanche</span><strong>Fermé</strong></li>
+        </ul>
+        <p>Pas besoin de rendez-vous : venez avec votre vélo.</p>
+      </section>
 
-        <div class="titre" id="selle">Remise en selle</div>
-        <p>Vous n'avez pas fait de vélo depuis longtemps ? Notre atelier « Remise en selle » vous accompagne pour reprendre confiance : réglage du vélo, conseils de sécurité, premiers trajets en ville. Il a lieu un samedi par mois, de 10 h à 12 h. Gratuit pour les adhérents, sur inscription par mail ou par téléphone (<a href="#infos">cliquez ici</a>).</p>
+      <section class="info-card prices-card" aria-labelledby="prices-title">
+        <h2 id="prices-title">Tarifs</h2>
+        <ul class="price-list">
+          <li><span>Première visite</span><strong>Gratuite</strong></li>
+          <li><span>Tarif réduit (étudiants, demandeurs d'emploi)</span><strong>8 €</strong></li>
+          <li><span>Adhésion annuelle</span><strong>15 €</strong></li>
+          <li><span>Pièces d'occasion</span><strong>Prix libre</strong></li>
+          <li><span>Pièces neuves</span><strong>À prix coûtant</strong></li>
+        </ul>
+      </section>
+    </div>
 
-        <div class="titre" id="infos">Infos</div>
-        <p class="petit">L'atelier est ouvert le mardi de 17 h à 20 h, le jeudi de 17 h à 20 h et le samedi de 10 h à 13 h et de 14 h à 18 h (fermé les autres jours). Pas besoin de rendez-vous : venez avec votre vélo. Adhésion annuelle : 15 € (tarif réduit étudiants et demandeurs d'emploi : 8 €). Première visite gratuite. Pièces d'occasion à prix libre, pièces neuves à prix coûtant. L'adhésion donne accès à l'atelier toute l'année, à tous les horaires d'ouverture. Adresse : 12 rue du Moyeu, 44000 Nantes. Mail : bonjour@larustine.example. Téléphone : 02 40 00 00 00. Garage à vélos devant l'atelier.</p>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" class="pied">© La Rustine 2015 - tous droits réservés</td>
-    </tr>
-  </table>
-  <script src="js/main.js"></script>
+    <section class="visit-card" aria-labelledby="visit-title">
+      <div>
+        <h2 id="visit-title">Nous trouver</h2>
+        <address>12 rue du Moyeu, 44000 Nantes</address>
+        <p>Garage à vélos devant l'atelier.</p>
+      </div>
+      <div class="contact-details">
+        <h3>Nous contacter</h3>
+        <p>Mail : <a href="mailto:bonjour@larustine.example">bonjour@larustine.example</a></p>
+        <p>Téléphone : <a href="tel:+33240000000">02 40 00 00 00</a></p>
+      </div>
+      <a class="button" href="infos-pratiques.html">Infos pratiques</a>
+    </section>
+  </main>
 </body>
 </html>
